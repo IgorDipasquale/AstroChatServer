@@ -1,0 +1,144 @@
+@import "/assets/common.css";
+body{
+    min-height:100vh;
+    background:linear-gradient(-45deg, var(--darkblue), var(--lightblue), var(--lightblue2));
+    background-repeat: no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+.container{
+    gap:50px;
+    border-radius:20px;
+    padding:20px;
+    display:flex;
+    justify-content: space-between;
+    background:var(--white);
+    display:flex;
+}
+
+.container img{
+    border-radius:20px;
+}
+
+.container .form {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.container .form .maintitle{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    gap:20px;
+    justify-content: center;
+}
+.container .form .maintitle h1{
+    font-size:35px;
+    color:var(--darkblue);
+}
+
+.container .form .maintitle .title{
+    color:var(--lightblue2);
+    font-size:37px;
+    font-weight:300;
+}
+
+.container .form .maintitle .message{
+    font-size:20px;
+    font-weight: 700;
+    padding:5px 20px;
+    border-radius:5px;
+    text-align: center;
+}
+
+
+.container .form .maintitle .message.green{
+    color:var(--darkgreen);
+    
+}
+
+.container .form .maintitle .message.red{
+    color:var(--darkred);
+}
+
+.container .form .maintitle .message.yellow{
+    color:var(--darkyellow);
+}
+
+
+
+.container .form .maintitle .message i{
+    font-size:23px;
+}
+
+.container .form .inputs{
+    display:flex;
+    flex-direction: column;
+    width:100%;
+    gap:20px;
+}
+.container .form .inputs .input{
+    width:100%;
+    border:1px solid var(--lightblue);
+    background:var(--lightblue2);
+    border-radius:50px;
+    padding:10px;
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    
+}
+
+.container .form .inputs .input input{
+    width:100%;
+    background:transparent;
+    border:0;
+    outline:0;
+    font-size:18px;
+    color:var(--white);
+    font-weight:300;
+}
+
+.container .form .inputs .input input::placeholder{
+    color:var(--white);
+    font-weight:300;
+}
+
+.container .form .inputs .input i{
+    background:var(--white);
+    padding:10px;
+    border-radius:50%;
+    font-size:20px;
+}
+
+.container .form .submitBtn{
+    padding:10px;
+    font-size:18px;
+    background:var(--lightblue);
+    color:var(--white);
+    border:none;
+    outline:none;
+    border-radius:20px;
+    font-weight: 700;
+}
+
+.container .form p a{
+    color:var(--lightblue);
+}
+
+.container .form p a:hover{
+   text-decoration: none;
+}
+@media screen and (max-width:768px) {
+    .container img{
+        display:none;
+    }
+    .container .form {
+        gap:50px;
+    }
+}
